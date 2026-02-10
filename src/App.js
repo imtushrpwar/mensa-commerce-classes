@@ -1,25 +1,32 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react'
 
-function App() {
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Navbar from './components/Navbar'
+import Footer from './components/Footer'
+import Home from './pages/Home'
+import About from './pages/About'
+import TimeTable from './pages/TImeTable'
+import StudentsCorners from './pages/StudentsCorners'
+import Testimonals from './pages/Testimonals'
+import Courses from './pages/Courses'
+import Contact from './pages/Contact'
+import "./Style.css";
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
-}
+      <BrowserRouter>
+        <Navbar />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path='/about_us' element={<About />} />
+          <Route path='/time_table' element={<TimeTable/>} />
+          <Route path='/students_corner' element={<StudentsCorners/>} />
+          <Route path='/testimonials' element={<Testimonals />} />
+          <Route path='/courses' element= {<Courses /> } />
+          <Route path='/contact_us' element= {<Contact /> } />
 
-export default App;
+        </Routes>
+        <Footer />
+
+      </BrowserRouter>
+  )
+}

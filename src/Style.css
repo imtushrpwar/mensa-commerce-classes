@@ -1,0 +1,302 @@
+/* Navbar */
+
+html, body {
+  overflow-x: hidden;
+}
+
+.top_menu_btn {
+    background-color: #651f8f;
+    color: white;
+}
+
+.top_menu_btn:hover {
+    background-color: #651f8f;
+    color: white;
+}
+@media(max-width: 667px) {
+   .top_menu_btn{
+       margin-left: 50px;
+       margin-right: 0px;
+    }
+}
+
+.courses-btn {
+    color: white;
+    background-color: #651f8f;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 10px;
+}
+
+.nav-link {
+    font-weight: bold;
+}
+
+
+
+/* Home Page */
+.slider-bg-color {
+    background-color: #4a1a58;
+    color: white;
+    height: auto;
+    width: 100%;
+    float: left;
+}
+
+.about-area {
+    background-color: #ffde59;
+    height: 500px;
+    width: 100%;
+    float: left;
+    background-image: url("https://mensaclasses.com/images/about-us-y.jpg");
+    background-size: cover;
+    background-position: 150px 0;
+    background-repeat: no-repeat;
+}
+
+@media(max-width: 667px) {
+    .about-area {
+        height: auto;
+        background-image: none;
+        padding-bottom: 40px;
+    }
+}
+
+.about-counter {
+    margin-top: -100px;
+    float: left;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+@media(max-width: 667px) {
+    .about-counter {
+        margin-top: -80px;
+        margin-bottom: 50px;
+    }
+}
+
+.card-bg-1 {
+    background-color: #fffceb;
+}
+
+.card-bg-1:hover {
+    background-color: rgb(252, 236, 79);
+    transition: all;
+    transition-duration: 1000ms;
+}
+
+.card-bg-2 {
+    background-color: #fff3ed;
+}
+
+.card-bg-2:hover {
+    background-color: rgb(252, 236, 83);
+    transition: all;
+    transition-duration: 1000ms;
+}
+
+.card-bg-3 {
+    background-color: #e5f4fc;
+}
+
+.card-bg-3:hover {
+    background-color: rgb(252, 236, 86);
+    transition: all;
+    transition-duration: 1000ms;
+}
+
+.why-choose-area {
+    background-color: #e3f3ff;
+    height: auto;
+    width: 100%;
+    float: left;
+}
+
+.why-choose-icon {
+    height: 100px;
+    width: 100px;
+    border: 6px solid white;
+    outline: 1px solid #651f8f;
+    background-color: #651f8f;
+    border-radius: 50%;
+}
+
+
+
+/* Footer */
+.footer_bg {
+    background-color: #562247;
+    color: white;
+    height: auto;
+    width: 100%;
+    float: left;
+
+}
+
+/* About Us Page */
+.about-us-bg{
+     height: 200px;
+    width: 100%;
+    float: left;
+    background-image: url("https://mensaclasses.com/images/blu_stripes.jpg");
+}
+
+@media(max-width: 667px) {
+    .about-us-bg {
+        height: 130px;
+    }
+}
+
+/* Time Table Page */
+.time-table-bg{
+     height: 200px;
+    width: 100%;
+    float: left;
+    background-image: url("https://mensaclasses.com/images/blu_stripes.jpg");
+}
+
+@media(max-width: 667px) {
+    .time-table-bg {
+        height: 130px;
+    }
+}
+
+.time-table-details-bg {
+    background-color: #e3f3ff;
+    height: auto;
+    width: 100%;
+    float: left;
+}
+
+.link {
+    color: black;
+    text-decoration: none;
+}
+
+/* Students Corners Page */
+.students-corners-bg{
+     height: 200px;
+    width: 100%;
+    float: left;
+    background-image: url("https://mensaclasses.com/images/blu_stripes.jpg");
+}
+
+@media(max-width: 667px) {
+    .students-corners-bg {
+        height: 130px;
+    }
+}
+
+/* Testimonal Page */
+.testimonals-bg{
+     height: 200px;
+    width: 100%;
+    float: left;
+    background-image: url("https://mensaclasses.com/images/blu_stripes.jpg");
+}
+
+@media(max-width: 667px) {
+    .testimonals-bg {
+        height: 130px;
+    }
+}
+
+.view-btn {
+    background-color: #651f8f;
+    padding: 10px 30px;
+    color: white;
+    border: none;
+    border-radius: 40px;
+}
+
+.view-btn:hover {
+    background-color: #651f8f;
+    padding: 10px 30px;
+    color: white;
+    border: none;
+    border-radius: 40px;
+}
+
+.quotes {
+    background-color: #651f8f;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    z-index: 999;
+
+}
+
+.testimonal-card {
+ background-color: #e3f3ff;
+ position: relative;
+ height: 100%;
+}
+
+.testimonal-card:hover {
+    background-color: rgb(68, 18, 98);
+    color: white;
+}
+
+.testimonial-user {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -20px; /* keeps overlap look */
+}
+
+.testimonials-pic {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  z-index: 999;
+}
+
+.testimonal-name {
+  margin-top: 8px;
+}
+
+/* Contact US page */
+.contact-us-bg{
+     height: 200px;
+    width: 100%;
+    float: left;
+    background-image: url("https://mensaclasses.com/images/blu_stripes.jpg");
+}
+
+@media(max-width: 667px) {
+    .contact-us-bg {
+        height: 130px;
+    }
+}
+
+.contact-us-area {
+    background-color: #ffde59;
+    height: 500px;
+    width: 100%;
+    float: left;
+    background-image: url("https://mensaclasses.com/images/about-us-y.jpg");
+    background-size: cover;
+    /* background-position: 150px 0; */
+    background-repeat: no-repeat;
+}
+
+
+/*Courses Page */
+/* Testimonal Page */
+.courses-bg{
+     height: 200px;
+    width: 100%;
+    float: left;
+    background-image: url("https://mensaclasses.com/images/blu_stripes.jpg");
+}
+
+@media(max-width: 667px) {
+    .courses-bg {
+        height: 130px;
+    }
+}
+
+
