@@ -22,6 +22,7 @@ export default function Testimonals() {
               <iframe
                 width="100%"
                 height="200"
+                  title="Video Testimonial 1"
                 src="https://www.youtube.com/embed/zFKmvaCl2u4"
                 allowFullScreen
               ></iframe>
@@ -33,6 +34,7 @@ export default function Testimonals() {
               <iframe
                 width="100%"
                 height="200"
+                  title="Video Testimonial 2"
                 src="https://www.youtube.com/embed/dU-92wDtO94"
                 allowFullScreen
               ></iframe>
@@ -44,6 +46,7 @@ export default function Testimonals() {
               <iframe
                 width="100%"
                 height="200"
+                  title="Video Testimonial 3"
                 src="https://www.youtube.com/embed/UyIqk9JbanQ"
                 allowFullScreen
               ></iframe>
@@ -55,13 +58,14 @@ export default function Testimonals() {
               <iframe
                 width="100%"
                 height="200"
+                  title="Video Testimonial 4"
                 src="https://www.youtube.com/embed/u4ZZwrrhKoA"
               ></iframe>
             </div>
           </div>
 
           <div className='col-12 text-center'>
-            <a className='btn view-btn mt-5' href="">View all Testimonals</a>
+            <a className='btn view-btn mt-5' href="/testimonials">View all Testimonals</a>
           </div>
 
         </div>

@@ -87,10 +87,10 @@ export default function Footer() {
                   <h3>Courses</h3>
 
                   <ul>
-                    <li className='mt-3'><a > F.Y.J.C</a></li>
-                    <li className='mt-2'><a > S.Y.J.C</a></li>
-                    <li className='mt-2'><a > CA (CAFC, CA Inter, CA Final)</a></li>
-                    <li className='mt-2'><a > CS</a></li>
+                    <li className='mt-3'> F.Y.J.C</li>
+                    <li className='mt-2'> S.Y.J.C</li>
+                    <li className='mt-2'> CA (CAFC, CA Inter, CA Final)</li>
+                    <li className='mt-2'> CS</li>
 
                   </ul>
                 </div>

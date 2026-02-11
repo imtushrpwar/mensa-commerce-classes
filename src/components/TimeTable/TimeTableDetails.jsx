@@ -22,19 +22,19 @@ export default function TimeTableDetails() {
                             </thead>
                             <tbody >
                                 <tr >
-                                    <td><a className='link' href="#">BK Demo lecture 1</a></td>
-                                    <td><a className='link' href="#">Matds Demo lecture 1</a></td>
-                                    <td><a className='link' href="#">MBK Demo lecture</a></td>
-                                    <td><a className='link' href="#">Accounts Demo lecture</a></td>
-                                    <td><a className='link' href="#">Advanced Accounts Demo lecture</a></td>
+                                    <td><a className='link' href="https://www.youtube.com/watch?v=KkdyhMtDnwo">BK Demo lecture 1</a></td>
+                                    <td><a className='link' href="https://www.youtube.com/watch?v=3w8VxTxB5Jg">Matds Demo lecture 1</a></td>
+                                    <td><a className='link' href="https://www.youtube.com/watch?v=fqhBYH3LggM">MBK Demo lecture</a></td>
+                                    <td><a className='link' href="https://www.youtube.com/watch?v=QQj33O-zW6c&t=1424s">Accounts Demo lecture</a></td>
+                                    <td><a className='link' href="https://www.youtube.com/watch?v=HrQBWHUgPk0&t=3084s">Advanced Accounts Demo lecture</a></td>
 
                                 </tr>
                                 <tr >
-                                    <td><a className='link' href="#">BK Demo lecture 1</a></td>
-                                    <td><a className='link' href="#">Matds Demo lecture 1</a></td>
-                                    <td><a className='link' href="#">MBK Demo lecture</a></td>
-                                    <td><a className='link' href="#">Accounts Demo lecture</a></td>
-                                    <td><a className='link' href="#">Advanced Accounts Demo lecture</a></td>
+                                    <td><a className='link' href="https://www.youtube.com/watch?v=KkdyhMtDnwo">BK Demo lecture 1</a></td>
+                                    <td><a className='link' href="https://www.youtube.com/watch?v=3w8VxTxB5Jg">Matds Demo lecture 1</a></td>
+                                    <td><a className='link' href="https://www.youtube.com/watch?v=fqhBYH3LggM">MBK Demo lecture</a></td>
+                                    <td><a className='link' href="https://www.youtube.com/watch?v=QQj33O-zW6c&t=1424s">Accounts Demo lecture</a></td>
+                                    <td><a className='link' href="https://www.youtube.com/watch?v=HrQBWHUgPk0&t=3084s">Advanced Accounts Demo lecture</a></td>
 
                                 </tr>
 
